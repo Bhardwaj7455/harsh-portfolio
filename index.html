@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harsh Bhardwaj – Frontend Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: crisp, architectural, confident engineer
+   IDEA: a blueprint sheet — exact lines, concrete planes, one safety-yellow mark
+   PICTURE: a drawn browser + phone mock-up of a dashboard, the kind of UI he ships
+   COLOUR and TYPE: night #0c0913, violet #8b5cf6 / #c4b5fd with glow; Hanken Grotesk
+   LAYOUT: slim top bar, oversized name, mock-up, then ruled rows for experience, skills, work */
+:root{color-scheme:dark;--bg:#0c0913;--ink:#f3f0fa;--mute:#a59fb8;--plane:#120e1f;--plane2:#17122a;--line:#2f2650;--soft:#2a2240;--y:#8b5cf6;--y2:#c4b5fd;--y3:#6d28d9}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:1.05;text-wrap:balance;font-weight:700}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(5vw,18px)}
+/* top bar */
+header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--soft)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.mark{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none}
+.mark i{width:30px;height:30px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-style:normal;font-size:14px}
+.nav{display:flex;flex-wrap:wrap;gap:6px 26px;font-size:15px}
+.nav a{text-decoration:none;color:var(--mute)}.nav a:hover{color:var(--ink)}
+/* hero */
+.hero{padding:clamp(40px,7vw,90px) 0 0}
+.status{display:inline-flex;align-items:center;gap:10px;font-size:15px;color:var(--mute)}
+.status b{width:10px;height:10px;background:var(--y);outline:1px solid var(--ink)}
+.name{font-size:clamp(48px,10vw,128px);font-weight:800;letter-spacing:-.035em;margin:18px 0 0;line-height:.95}
+.role{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end;margin-top:28px;padding-bottom:40px;border-bottom:1px solid var(--line)}
+.role h2{font-size:clamp(24px,3vw,34px);font-weight:500}
+.role p{margin:0;color:var(--mute);max-width:520px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;font:600 16px "Hanken Grotesk",sans-serif;text-decoration:none;border:1.5px solid var(--ink);background:none;color:var(--ink);cursor:pointer;transition:background .2s,color .2s}
+.b.solid{background:var(--ink);color:var(--bg)}
+.b:hover{background:var(--y);color:#111;border-color:#111}
+.b:focus-visible,a:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+/* picture */
+.scene{position:relative;background:var(--plane);margin-top:40px;padding:clamp(24px,5vw,60px);display:grid;place-items:center;overflow:hidden}
+.scene::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--soft) 1px,transparent 1px),linear-gradient(90deg,var(--soft) 1px,transparent 1px);background-size:40px 40px;opacity:.55}
+.scene svg{position:relative;width:100%;max-width:880px;height:auto;display:block}
+.cap{position:absolute;left:clamp(16px,3vw,28px);bottom:14px;font-size:13px;color:var(--mute)}
+/* sections */
+section{padding:clamp(60px,8vw,110px) 0}
+.sh{display:grid;grid-template-columns:260px minmax(0,1fr);gap:40px;margin-bottom:40px}
+.sh small{font-size:15px;color:var(--mute);padding-top:10px;border-top:3px solid var(--ink);align-self:start}
+.sh h2{font-size:clamp(32px,4.5vw,52px)}
+.body{display:grid;grid-template-columns:260px minmax(0,1fr);gap:40px}
+.lead{font-size:clamp(19px,2vw,22px);margin:0 0 18px;max-width:760px}
+.muted{color:var(--mute);max-width:700px;margin:0}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);margin-top:40px}
+.facts div{padding:20px 20px 0 0}
+.facts strong{display:block;white-space:nowrap;font-size:clamp(26px,3vw,40px);font-weight:700;letter-spacing:-.02em}
+.facts span{font-size:15px;color:var(--mute)}
+/* experience rows */
+.row{display:grid;grid-template-columns:260px minmax(0,1fr);gap:40px;padding:34px 0;border-top:1px solid var(--line)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.when{font-weight:600;white-space:nowrap}
+.where{color:var(--mute);font-size:15px}
+.row h3{font-size:26px;margin-bottom:12px}
+.row ul{margin:0;padding-left:20px;color:var(--mute)}
+.row li{margin:6px 0}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tags span{font-size:14px;padding:4px 12px;background:var(--plane2);border:1px solid var(--soft)}
+/* skills */
+.groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
+.grp{padding:26px 26px 26px 0}
+.grp+.grp{padding-left:26px;border-left:1px solid var(--soft)}
+.grp h3{font-size:20px;margin-bottom:14px}
+.grp li{list-style:none;padding:9px 0;border-bottom:1px dashed var(--soft);display:flex;justify-content:space-between;gap:12px}
+.grp li em{font-style:normal;color:var(--mute);font-size:14px;white-space:nowrap}
+.grp ul{margin:0;padding:0}
+/* work */
+.work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:var(--line);border:2px solid var(--line)}
+.card{background:var(--bg);padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;gap:12px;transition:background .25s}
+.card:hover{background:var(--plane2)}
+.card .k{font-size:14px;color:var(--mute)}
+.card h3{font-size:26px}
+.card p{margin:0;color:var(--mute)}
+.card .at{margin-top:auto;padding-top:10px;font-size:14px;font-weight:600}
+.card:hover .at{box-shadow:inset 0 -8px 0 var(--y);align-self:start}
+/* contact */
+.contact{background:var(--ink);color:var(--bg)}
+.contact .sh small{border-color:var(--y);color:inherit;opacity:.75}
+.contact .muted{color:inherit;opacity:.75}
+.email{font-size:clamp(18px,4.6vw,56px);font-weight:700;letter-spacing:-.02em;text-decoration:none;overflow-wrap:anywhere;background:linear-gradient(var(--y),var(--y)) 0 100%/0 30% no-repeat;transition:background-size .35s}
+.email:hover{background-size:100% 30%;color:#111}
+.contact .b{border-color:var(--bg);color:var(--bg)}
+.contact .b:hover{background:var(--y);color:#111;border-color:var(--y)}
+footer{background:var(--ink);color:var(--bg);border-top:1px solid #444}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding:22px 0;font-size:14px;opacity:.7}
+@media(max-width:900px){
+  .sh,.body,.row{grid-template-columns:1fr;gap:14px}
+  .role{grid-template-columns:1fr;gap:18px}
+  .groups{grid-template-columns:1fr}.grp,.grp+.grp{padding:22px 0;border-left:0}
+  .grp+.grp{border-top:1px solid var(--soft)}
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:640px){
+  .nav a:not(.keep){display:none}
+  .work{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:no-preference){
+  .blink{animation:bl 1.1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+}
+
+/* effects carried over: glow, gradients, float, reveal */
+body{background:radial-gradient(900px 500px at 85% -5%,rgba(139,92,246,.16),transparent 60%),var(--bg)}
+header{background:rgba(12,9,19,.78);backdrop-filter:blur(12px)}
+.mark i{background:linear-gradient(135deg,var(--y),var(--y3));color:#fff;border-radius:8px;box-shadow:0 0 18px rgba(139,92,246,.5)}
+.status b{background:#22c55e;outline:0;border-radius:50%;box-shadow:0 0 10px #22c55e}
+.status{padding:8px 16px;border:1px solid var(--soft);border-radius:999px;background:var(--plane2)}
+.name{background:linear-gradient(180deg,#fff 10%,var(--y2) 60%,var(--y));-webkit-background-clip:text;background-clip:text;color:transparent}
+.b{border-radius:12px;border-color:var(--line);transition:transform .2s,box-shadow .2s,background .2s}
+.b.solid{background:linear-gradient(135deg,var(--y),var(--y3));color:#fff;border-color:transparent;box-shadow:0 8px 30px rgba(139,92,246,.35)}
+.b:hover{transform:translateY(-2px);background:var(--plane2);color:var(--ink);border-color:var(--y)}
+.b.solid:hover{background:linear-gradient(135deg,#9d74f8,var(--y3));color:#fff;box-shadow:0 12px 36px rgba(139,92,246,.5)}
+.b:focus-visible,a:focus-visible{outline-color:var(--y2)}
+.scene{border:1px solid var(--soft);border-radius:24px;background:radial-gradient(ellipse at 50% 0%,rgba(139,92,246,.22),transparent 65%),var(--plane)}
+.scene::before{opacity:.35}
+.sh small{border-top-color:var(--y);color:var(--y2)}
+.facts{border-top-color:var(--soft)}.facts strong{color:var(--y2)}
+.row{border-top-color:var(--soft)}.row:last-child{border-bottom-color:var(--soft)}
+.when{color:var(--y2)}
+.tags span{border-radius:999px;background:#221a3d;border-color:transparent;color:var(--y2)}
+.groups{border-top-color:var(--soft)}
+.grp{transition:background .3s}.grp li{transition:color .2s,padding .2s}.grp li:hover{color:var(--y2);padding-left:6px}
+.work{gap:20px;background:none;border:0}
+.card{position:relative;overflow:hidden;border:1px solid var(--soft);border-radius:20px;background:linear-gradient(160deg,#1b1530,#130f22);transition:transform .3s,border-color .3s}
+.card::after{content:"";position:absolute;width:220px;height:220px;right:-80px;top:-80px;border-radius:50%;background:radial-gradient(rgba(139,92,246,.35),transparent 70%);opacity:0;transition:opacity .4s;pointer-events:none}
+.card:hover{transform:translateY(-5px);border-color:#4c3d78;background:linear-gradient(160deg,#1b1530,#130f22)}.card:hover::after{opacity:1}
+.card .k{color:var(--y2)}
+.card:hover .at{box-shadow:none;color:var(--y2)}
+.contact{background:radial-gradient(ellipse at 50% 0%,rgba(139,92,246,.22),transparent 60%),var(--plane);color:var(--ink);border-top:1px solid var(--soft)}
+.contact .sh small{border-color:var(--y)}
+.email{background:linear-gradient(90deg,var(--y2),var(--y));-webkit-background-clip:text;background-clip:text;color:transparent;transition:filter .3s}
+.email:hover{background-size:auto;color:transparent;filter:drop-shadow(0 0 14px rgba(139,92,246,.7))}
+.contact .b{border-color:var(--line);color:var(--ink)}
+.contact .b:hover{background:var(--plane2);color:var(--ink);border-color:var(--y)}
+footer{background:var(--bg);color:var(--mute);border-top:1px solid var(--soft)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:no-preference){.fl{animation:float 6s ease-in-out infinite}.fl2{animation-delay:-3s}@keyframes float{50%{transform:translateY(-8px)}}}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* photo */
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:center}
+.avatar{position:relative;width:clamp(200px,26vw,330px);aspect-ratio:1;margin-right:20px}
+.ringp{position:absolute;inset:0;border-radius:50%;padding:5px;background:conic-gradient(from 200deg,var(--y),var(--y2),var(--y3),var(--y));box-shadow:0 0 60px rgba(139,92,246,.5),0 0 0 10px rgba(139,92,246,.08)}
+.ringp img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%;border:4px solid var(--bg)}
+.chip{position:absolute;display:flex;align-items:center;gap:8px;padding:9px 15px;border-radius:12px;background:rgba(23,18,42,.92);border:1px solid #3b2f63;font-size:14px;font-weight:600;white-space:nowrap;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.chip b{color:var(--y2);font-weight:400}
+.c1{top:8%;right:-16px}.c2{bottom:8%;left:-24px}.c3{top:4%;left:-20px}
+.art{margin:0;align-self:start;position:sticky;top:90px;border-radius:24px;overflow:hidden;border:1px solid var(--soft);box-shadow:0 20px 60px rgba(139,92,246,.25)}
+.art img{display:block;width:100%;height:auto;transition:transform .6s}
+.art:hover img{transform:scale(1.04)}
+@media(prefers-reduced-motion:no-preference){.chip{animation:float 5s ease-in-out infinite}.c2{animation-delay:-2.5s}.c3{animation-delay:-1.2s}}
+@media(max-width:900px){
+  .top{grid-template-columns:1fr;gap:34px}.avatar{justify-self:center}.status{font-size:14px}
+  .top>div:first-child{order:2}.avatar{order:1;margin:0}
+  .name{margin-top:14px}
+  .art{position:static;max-width:420px;width:100%;justify-self:center}
+}
+@media(max-width:420px){.c1{right:-6px}.c2{left:-6px}.chip{font-size:13px;padding:7px 12px}}
+.cinfo{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:0;max-width:620px}
+.cinfo li{display:flex;flex-wrap:wrap;gap:6px 18px;padding:12px 0;border-bottom:1px dashed var(--soft)}
+.cinfo span{width:90px;color:var(--mute);font-size:15px}
+.cinfo a{text-decoration:none;overflow-wrap:anywhere}.cinfo a:hover{color:var(--y2)}
+.ic{width:18px;height:18px;flex:none}
+.b{gap:8px}
+.cvbtn{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:10px;background:linear-gradient(135deg,var(--y),var(--y3));color:#fff!important;font-weight:600;box-shadow:0 4px 18px rgba(139,92,246,.4);transition:transform .2s}
+.cvbtn:hover{transform:translateY(-1px)}
+.cvbtn .ic{width:16px;height:16px}
+.nav{align-items:center}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a href="#top" class="mark"><i>HB</i>Harsh Bhardwaj</a>
+    <nav class="nav">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#contact" class="keep">Contact</a>
+      <a href="Harsh_Bhardwaj_CV.pdf" download="Harsh_Bhardwaj_CV.pdf" class="cvbtn keep"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>CV</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="wrap hero">
+  <div class="top">
+    <div>
+      <span class="status"><b></b>Open to frontend roles · Bengaluru / Gurugram</span>
+      <h1 class="name">Harsh<br>Bhardwaj</h1>
+    </div>
+    <div class="avatar">
+      <div class="ringp"><img src="photo.jpg" alt="Portrait of Harsh Bhardwaj" width="1600" height="1600"></div>
+      <span class="chip c1"><b>✦</b> Angular</span>
+      <span class="chip c2"><b>✦</b> React.js</span>
+      <span class="chip c3"><b>✦</b> TypeScript</span>
+    </div>
+  </div>
+  <div class="role">
+    <div>
+      <h2>Software &amp; frontend developer building fast, responsive web and mobile apps.</h2>
+      <div class="acts">
+        <a href="Harsh_Bhardwaj_CV.pdf" download="Harsh_Bhardwaj_CV.pdf" class="b solid"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Download CV</a>
+        <a href="#work" class="b">See my work</a>
+      </div>
+    </div>
+    <p>4.5+ years with Angular, React.js, Next.js, Redux, React Native and TypeScript. I'm building a fintech wealth-management platform at Centricity Wealth Tech, where I owned the UI of its Angular 19 migration.</p>
+  </div>
+
+  <div class="scene" aria-hidden="true">
+    <svg viewBox="0 0 880 440" font-family="Hanken Grotesk, sans-serif">
+      <defs>
+        <filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="18" flood-color="#8b5cf6" flood-opacity=".35"/></filter>
+      <linearGradient id="vg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#6d28d9"/></linearGradient></defs>
+      <!-- browser -->
+      <g filter="url(#sh)" class="fl">
+        <rect x="20" y="20" width="640" height="390" fill="#17122a" stroke="#3b2f63" stroke-width="2"/>
+        <rect x="20" y="20" width="640" height="38" fill="#0c0913"/>
+        <circle cx="42" cy="39" r="6" fill="#8b5cf6"/><circle cx="62" cy="39" r="6" fill="#3b2f63"/><circle cx="82" cy="39" r="6" fill="#3b2f63"/>
+        <rect x="110" y="29" width="300" height="20" fill="#221a3d"/>
+        <text x="122" y="44" font-size="12" fill="#c4b5fd">advisory-dashboard / portfolio</text>
+        <!-- sidebar -->
+        <rect x="20" y="58" width="130" height="352" fill="#120e1f"/>
+        <g fill="#f3f0fa"><rect x="38" y="80" width="80" height="10"/></g>
+        <g fill="#4c3d78"><rect x="38" y="112" width="90" height="8"/><rect x="38" y="136" width="70" height="8"/><rect x="38" y="160" width="84" height="8"/><rect x="38" y="184" width="64" height="8"/></g>
+        <rect x="30" y="106" width="4" height="20" fill="#8b5cf6"/>
+        <!-- stat cards -->
+        <g stroke="#3b2f63" stroke-width="1.5" fill="#17122a">
+          <rect x="172" y="80" width="146" height="78"/><rect x="334" y="80" width="146" height="78"/><rect x="496" y="80" width="146" height="78"/>
+        </g>
+        <rect x="172" y="80" width="146" height="78" fill="url(#vg)" stroke="#a78bfa" stroke-width="1.5"/>
+        <text x="186" y="104" font-size="12" fill="#ede9fe">Total AUM</text><text x="186" y="140" font-size="26" font-weight="700" fill="#f3f0fa">₹ 4.2 Cr</text>
+        <text x="348" y="104" font-size="12" fill="#a59fb8">FD maturity</text><text x="348" y="140" font-size="26" font-weight="700" fill="#f3f0fa">7.4%</text>
+        <text x="510" y="104" font-size="12" fill="#a59fb8">Clients</text><text x="510" y="140" font-size="26" font-weight="700" fill="#f3f0fa">128</text>
+        <!-- chart -->
+        <rect x="172" y="176" width="470" height="214" fill="#17122a" stroke="#3b2f63" stroke-width="1.5"/>
+        <g stroke="#241c3b"><line x1="190" y1="230" x2="625" y2="230"/><line x1="190" y1="280" x2="625" y2="280"/><line x1="190" y1="330" x2="625" y2="330"/></g>
+        <g fill="#2b2150" stroke="#3b2f63" stroke-width="1.2">
+          <rect x="205" y="300" width="34" height="70"/><rect x="259" y="275" width="34" height="95"/><rect x="313" y="288" width="34" height="82"/>
+          <rect x="367" y="250" width="34" height="120"/><rect x="421" y="262" width="34" height="108"/><rect x="475" y="228" width="34" height="142"/>
+        </g>
+        <rect x="529" y="205" width="34" height="165" fill="url(#vg)" stroke="#a78bfa" stroke-width="1.2"/>
+        <rect x="583" y="214" width="34" height="156" fill="#2b2150" stroke="#3b2f63" stroke-width="1.2"/>
+        <line x1="190" y1="370" x2="628" y2="370" stroke="#3b2f63" stroke-width="1.5"/>
+        <text x="190" y="200" font-size="13" font-weight="600" fill="#f3f0fa">Portfolio growth</text>
+      </g>
+      <!-- phone -->
+      <g filter="url(#sh)" class="fl fl2">
+        <rect x="690" y="70" width="168" height="340" rx="22" fill="#0c0913" stroke="#8b5cf6" stroke-width="2"/>
+        <rect x="700" y="84" width="148" height="312" rx="14" fill="#17122a"/>
+        <rect x="752" y="90" width="44" height="8" rx="4" fill="#3b2f63"/>
+        <text x="714" y="126" font-size="11" fill="#a59fb8">My FDs</text>
+        <text x="714" y="150" font-size="20" font-weight="700" fill="#f3f0fa">₹ 6,50,000</text>
+        <rect x="714" y="164" width="120" height="44" fill="url(#vg)" stroke="#a78bfa"/>
+        <text x="724" y="184" font-size="10" fill="#f3f0fa">FD Calculator</text>
+        <text x="724" y="199" font-size="12" font-weight="700" fill="#f3f0fa">7.25% p.a.</text>
+        <g fill="#120e1f" stroke="#2a2240"><rect x="714" y="220" width="120" height="38"/><rect x="714" y="266" width="120" height="38"/><rect x="714" y="312" width="120" height="38"/></g>
+        <g fill="#f3f0fa"><rect x="724" y="232" width="60" height="6"/><rect x="724" y="278" width="48" height="6"/><rect x="724" y="324" width="70" height="6"/></g>
+        <g fill="#4c3d78"><rect x="724" y="244" width="40" height="5"/><rect x="724" y="290" width="52" height="5"/><rect x="724" y="336" width="36" height="5"/></g>
+        <rect x="714" y="360" width="120" height="26" fill="url(#vg)"/><text x="744" y="377" font-size="11" fill="#17122a">Compare FDs</text>
+      </g>
+      <rect class="blink" x="415" y="34" width="2" height="12" fill="#8b5cf6"/>
+    </svg>
+    <span class="cap">Illustration: the kind of fintech UI I build, web and mobile</span>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap reveal">
+    <div class="sh"><small>About</small><h2>Clean UI, careful details, shipped right.</h2></div>
+    <div class="body">
+      <div></div>
+      <div>
+        <p class="lead">I'm a software and frontend developer from Gurugram with 4.5+ years of building SPAs, dashboards and mobile apps that people use every day.</p>
+        <p class="muted">At Centricity I develop a fintech advisory platform and its iOS and Android app. I owned the UI layer of the Angular 19 migration, cut bundle size by about 15–20%, rebuilt the partner onboarding journey and added Mixpanel tracking to the mobile app. Before that, at SingleInterface, I built React and Redux web apps, a drag-and-drop theme builder and SEO-friendly, high-traffic store pages for brands like Domino's, Tata 1mg and Patanjali. I care about performance, technical SEO, clean reusable components and testing my own work across browsers.</p>
+        <div class="facts">
+          <div><strong>4.5+</strong><span>Years experience</span></div>
+          <div><strong>v19</strong><span>Angular migration, UI owner</span></div>
+          <div><strong>15–20%</strong><span>Smaller bundle size</span></div>
+          <div><strong>MCA</strong><span>Chandigarh University</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" style="padding-top:0">
+  <div class="wrap reveal">
+    <div class="sh"><small>Experience</small><h2>Where I've worked.</h2></div>
+    <div id="jobs"></div>
+  </div>
+</section>
+
+<section id="skills" style="padding-top:0">
+  <div class="wrap reveal">
+    <div class="sh"><small>Skills</small><h2>What I work with.</h2></div>
+    <div class="groups" id="groups"></div>
+  </div>
+</section>
+
+<section id="work" style="padding-top:0">
+  <div class="wrap reveal">
+    <div class="sh"><small>Selected work</small><h2>Things I've built.</h2></div>
+    <div class="work" id="cards"></div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap reveal">
+    <div class="sh"><small>Contact</small><h2>Hiring for a frontend role? Let's talk.</h2></div>
+    <div class="body">
+      <div></div>
+      <div>
+        <p class="muted" style="margin-bottom:22px">Open to frontend and UI developer roles in Bengaluru and Gurugram.</p>
+        <a class="email" href="mailto:harshbhardwaj8273@gmail.com">harshbhardwaj8273@gmail.com</a>
+        <ul class="cinfo">
+          <li><span>Phone</span><a href="tel:+917455847414">+91 74558 47414</a></li>
+          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/harshbhardwaj-dev" target="_blank" rel="noopener">linkedin.com/in/harshbhardwaj-dev ↗</a></li>
+          <li><span>Location</span>Gurugram, Haryana</li>
+        </ul>
+        <div class="acts" style="margin-top:28px"><a href="Harsh_Bhardwaj_CV.pdf" download="Harsh_Bhardwaj_CV.pdf" class="b solid"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Download CV (PDF)</a><button class="b" id="copy">Copy email</button><a class="b" href="https://www.linkedin.com/in/harshbhardwaj-dev" target="_blank" rel="noopener">Connect on LinkedIn ↗</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap foot"><span id="yr"></span><span>Designed &amp; built by Harsh Bhardwaj</span></div></footer>
+
+<script>
+{
+const jobs=[
+  {when:"Sep 2024 – Present",co:"Centricity Wealth Tech Pvt Ltd, Gurugram · Fintech / Wealth Management",role:"Software Developer",
+   pts:["Develop and maintain a fintech advisory web app and operational dashboards with Angular, TypeScript, SCSS and Bootstrap; also worked on Next.js pages and features.",
+        "Owned the complete UI layer of the Angular 19 migration, upgrading to Bootstrap 5 and fixing all UI breakage while keeping every screen responsive and cross-browser compatible.",
+        "Rebuilt the Partner Empanelment (advisor onboarding) journey: fully responsive, Core Web Vitals-compliant and simpler, so partners finish onboarding faster.",
+        "Reduced bundle size and codebase by ~15–20% through dead-code removal, refactoring, lazy loading and optimised rendering.",
+        "Build React Native features for the iOS and Android app and added Mixpanel event tracking for key user actions.",
+        "Integrate REST APIs with backend developers, support Node.js bug fixes, and run cross-browser testing on BrowserStack with manual QA test cases."],
+   tags:["Angular 19","TypeScript","Next.js","React Native","Bootstrap 5","Mixpanel","BrowserStack"]},
+  {when:"Apr 2022 – Sep 2024",co:"SingleInterface, Gurugram · Hyperlocal marketing for multi-location brands",role:"UI Developer",
+   pts:["Built dynamic, mobile-first web apps with React.js (Hooks), Redux, TypeScript, JavaScript (ES6+) and SCSS.",
+        "Designed reusable Material UI component libraries for a consistent UI across product modules.",
+        "Developed SEO-friendly, high-traffic store pages for national brands like Patanjali, Tata 1mg, Domino's and Wow! Momo.",
+        "Improved Lighthouse scores and mobile load times with lazy loading, code splitting and asset minification.",
+        "Built a drag-and-drop Theme Builder in React and Redux with a PHP backend, cutting client onboarding time."],
+   tags:["React.js","Redux","TypeScript","Material UI","SCSS","PHP","SEO"]}
+];
+const groups=[
+  {t:"Frontend",s:[["Angular (v19)","Primary"],["React.js (Hooks)","Core"],["Next.js","SSR / pages"],["Redux & Context API","State"],["TypeScript","Daily"],["JavaScript (ES6+)","Daily"],["HTML5, CSS3 & SCSS","Expert"]]},
+  {t:"UI & Mobile",s:[["React Native","iOS & Android"],["Bootstrap 5 & Material UI","UI kits"],["Tailwind CSS","Styling"],["Responsive web design","Expert"],["Figma to code","Pixel-perfect"],["Reusable component libraries","Architecture"]]},
+  {t:"Quality, APIs & Tools",s:[["REST APIs & JSON","Integration"],["Performance & technical SEO","Core Web Vitals"],["Unit & cross-browser testing","BrowserStack"],["Node.js & PHP","Backend fixes"],["Mixpanel","Analytics"],["Git, JIRA & CI/CD","Workflow"],["Claude, ChatGPT & Cursor","AI-assisted dev"]]}
+];
+const work=[
+  {k:"Angular 19 · TypeScript · Bootstrap 5 · SCSS",t:"OneDigital Advisory Web App",d:"Built a new advisory dashboard from scratch, with a main dashboard, Team/Partners, Onboarding Summary and widgets made from reusable Angular components. Every screen is responsive from mobile to large monitors.",at:"Centricity"},
+  {k:"Angular · TypeScript · SCSS · REST APIs",t:"Partner Empanelment Redesign",d:"Rebuilt the multi-step advisor onboarding flow as a clear, guided roadmap with a new UI theme. It's fully responsive and passes Core Web Vitals, so partners finish faster with fewer drop-offs.",at:"Centricity"},
+  {k:"React Native · TypeScript · REST APIs",t:"Fixed Deposit Module, Mobile App",d:"FD Calculator, FD Comparison (up to 4 FDs side by side), Brochures Library and My FDs for iOS and Android, with form validation, friendly error handling and end-to-end QA test cases.",at:"Centricity"},
+  {k:"React.js · Redux · JavaScript · PHP",t:"Drag-and-Drop Theme Builder",d:"A no-code website and theme builder, with Redux managing layout, components and theme state, so teams can create brand websites quickly and onboard clients sooner.",at:"SingleInterface"}
+];
+const $=id=>document.getElementById(id);
+$("jobs").innerHTML=jobs.map(j=>`<div class="row"><div><div class="when">${j.when}</div><div class="where">${j.co}</div></div><div><h3>${j.role}</h3><ul>${j.pts.map(p=>`<li>${p}</li>`).join("")}</ul><div class="tags">${j.tags.map(t=>`<span>${t}</span>`).join("")}</div></div></div>`).join("");
+$("groups").innerHTML=groups.map(g=>`<div class="grp"><h3>${g.t}</h3><ul>${g.s.map(s=>`<li>${s[0]}<em>${s[1]}</em></li>`).join("")}</ul></div>`).join("");
+$("cards").innerHTML=work.map(w=>`<article class="card"><span class="k">${w.k}</span><h3>${w.t}</h3><p>${w.d}</p><span class="at">Built at ${w.at}</span></article>`).join("");
+$("yr").textContent="© "+new Date().getFullYear()+" Harsh Bhardwaj";
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+$("copy").addEventListener("click",async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText("harshbhardwaj8273@gmail.com");b.textContent="Copied ✓"}catch(err){b.textContent="Select the email above to copy"}setTimeout(()=>b.textContent="Copy email",2200)});
+}
+</script>
+</body>
+</html>
