@@ -4,6 +4,25 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Harsh Bhardwaj – Frontend Developer</title>
+<meta name="description" content="Harsh Bhardwaj – Software & Frontend Developer with 4.5+ years of experience in Angular, React.js, Next.js, Redux, React Native and TypeScript. View experience, skills, projects and download CV.">
+<link rel="canonical" href="https://harshbhardwaj.vercel.app/">
+<meta name="theme-color" content="#0c0913">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://harshbhardwaj.vercel.app/">
+<meta property="og:title" content="Harsh Bhardwaj – Software &amp; Frontend Developer">
+<meta property="og:description" content="4.5+ years building fast, responsive web and mobile apps with Angular, React.js, Next.js and React Native. View my work and download my CV.">
+<meta property="og:image" content="https://harshbhardwaj.vercel.app/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Harsh Bhardwaj – Software &amp; Frontend Developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Harsh Bhardwaj – Software &amp; Frontend Developer">
+<meta name="twitter:description" content="4.5+ years building fast, responsive web and mobile apps with Angular, React.js, Next.js and React Native.">
+<meta name="twitter:image" content="https://harshbhardwaj.vercel.app/og-image.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/favicon-512.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -143,9 +162,9 @@ header{background:rgba(12,9,19,.78);backdrop-filter:blur(12px)}
 .contact .b{border-color:var(--line);color:var(--ink)}
 .contact .b:hover{background:var(--plane2);color:var(--ink);border-color:var(--y)}
 footer{background:var(--bg);color:var(--mute);border-top:1px solid var(--soft)}
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.js .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:no-preference){.fl{animation:float 6s ease-in-out infinite}.fl2{animation-delay:-3s}@keyframes float{50%{transform:translateY(-8px)}}}
-@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 
 /* photo */
 .top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:center}
@@ -176,7 +195,10 @@ footer{background:var(--bg);color:var(--mute);border-top:1px solid var(--soft)}
 .cvbtn:hover{transform:translateY(-1px)}
 .cvbtn .ic{width:16px;height:16px}
 .nav{align-items:center}
-.hero{padding-left:max(5vw,18px);padding-right:max(5vw,18px)}.mark{white-space:nowrap}@media(max-width:820px){.nav a:not(.keep){display:none}}@media(max-width:380px){.nav a.keep:not(.cvbtn){display:none}.mark{font-size:15px}}@media(min-width:1800px){body{zoom:1.2}.name{font-size:120px}.avatar{width:320px}.wrap,.hero{padding-left:40px;padding-right:40px}}@media(min-width:2400px){body{zoom:1.5}}@media(min-width:3200px){body{zoom:1.9}}.nav{margin-left:auto}.burger{display:none;width:44px;height:44px;margin-left:10px;border:1px solid var(--line);border-radius:10px;background:var(--plane2);cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px;flex:none}.burger span{width:18px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s,opacity .25s}.mnav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;padding:6px max(5vw,18px) 16px;background:rgba(12,9,19,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--soft);box-shadow:0 20px 40px rgba(0,0,0,.5)}.mnav a{padding:14px 4px;border-bottom:1px dashed var(--soft);text-decoration:none;font-size:17px;font-weight:600}.mnav a:hover{color:var(--y2)}.mnav a:last-child{border:0}header.open .mnav{display:flex}header.open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}header.open .burger span:nth-child(2){opacity:0}header.open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}@media(max-width:820px){.burger{display:flex}.nav a.keep:not(.cvbtn){display:none}}@media(min-width:821px){.mnav{display:none!important}}</style>
+.plinks{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.plinks a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:10px;border:1px solid var(--line);text-decoration:none;font-size:14px;font-weight:600;transition:border-color .2s,background .2s}
+.plinks a:hover{border-color:var(--y);background:#221a3d}
+.hero{padding-left:max(5vw,18px);padding-right:max(5vw,18px)}.mark{white-space:nowrap}@media(max-width:820px){.nav a:not(.keep){display:none}}@media(max-width:380px){.nav a.keep:not(.cvbtn){display:none}.mark{font-size:15px}}@media(min-width:1800px){body{zoom:1.2}.name{font-size:120px}.avatar{width:320px}.wrap,.hero{padding-left:40px;padding-right:40px}}@media(min-width:2400px){body{zoom:1.5}}@media(min-width:3200px){body{zoom:1.9}}.nav{margin-left:auto}.burger{display:none;width:44px;height:44px;margin-left:10px;border:1px solid var(--line);border-radius:10px;background:var(--plane2);cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px;flex:none}.burger span{width:18px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s,opacity .25s}.mnav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;padding:6px max(5vw,18px) 16px;background:rgba(12,9,19,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--soft);box-shadow:0 20px 40px rgba(0,0,0,.5)}.mnav a{padding:14px 4px;border-bottom:1px dashed var(--soft);text-decoration:none;font-size:17px;font-weight:600}.mnav a:hover{color:var(--y2)}.mnav a:last-child{border:0}header.open .mnav{display:flex}header.open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}header.open .burger span:nth-child(2){opacity:0}header.open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}@media(max-width:820px){.burger{display:flex}.nav a.keep:not(.cvbtn){display:none}}@media(min-width:821px){.mnav{display:none!important}}.mark{min-height:44px}.cinfo a{display:inline-flex;align-items:center;min-height:44px}.email{display:inline-block;padding:8px 0}@media(max-width:820px){.cvbtn{min-height:44px;padding:0 16px}}</style>
 </head>
 <body>
 
@@ -186,7 +208,7 @@ footer{background:var(--bg);color:var(--mute);border-top:1px solid var(--soft)}
     <nav class="nav">
       <a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#contact" class="keep">Contact</a>
       <a href="Harsh_Bhardwaj_CV.pdf" download="Harsh_Bhardwaj_CV.pdf" class="cvbtn keep"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>CV</a>
-    </nav><button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button><div class="mnav" id="mnav"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#contact">Contact</a></div><script>{const h=document.querySelector('header'),b=document.getElementById('burger');b.addEventListener('click',()=>{const o=h.classList.toggle('open');b.setAttribute('aria-expanded',o)});document.getElementById('mnav').addEventListener('click',e=>{if(e.target.tagName==='A'){h.classList.remove('open');b.setAttribute('aria-expanded','false')}});document.addEventListener('keydown',e=>{if(e.key==='Escape')h.classList.remove('open')})}</script>
+    </nav><button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button><div class="mnav" id="mnav"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#contact">Contact</a></div><script>{const h=document.querySelector('header'),b=document.getElementById('burger');b.addEventListener('click',()=>{const o=h.classList.toggle('open');b.setAttribute('aria-expanded',o)});document.getElementById('mnav').addEventListener('click',e=>{if(e.target.tagName==='A'){h.classList.remove('open');b.setAttribute('aria-expanded','false')}});const c=()=>{h.classList.remove('open');b.setAttribute('aria-expanded','false')};document.addEventListener('keydown',e=>{if(e.key==='Escape')c()});document.addEventListener('click',e=>{if(h.classList.contains('open')&&!h.contains(e.target))c()})}</script>
   </div>
 </header>
 
@@ -198,7 +220,7 @@ footer{background:var(--bg);color:var(--mute);border-top:1px solid var(--soft)}
       <h1 class="name">Harsh<br>Bhardwaj</h1>
     </div>
     <div class="avatar">
-      <div class="ringp"><img src="photo.jpg" alt="Portrait of Harsh Bhardwaj" width="1600" height="1600"></div>
+      <div class="ringp"><img src="photo.jpg" alt="Portrait of Harsh Bhardwaj" width="640" height="640" fetchpriority="high"></div>
       <span class="chip c1"><b>✦</b> Angular</span>
       <span class="chip c2"><b>✦</b> React.js</span>
       <span class="chip c3"><b>✦</b> TypeScript</span>
@@ -295,21 +317,21 @@ footer{background:var(--bg);color:var(--mute);border-top:1px solid var(--soft)}
 <section id="experience" style="padding-top:0">
   <div class="wrap reveal">
     <div class="sh"><small>Experience</small><h2>Where I've worked.</h2></div>
-    <div id="jobs"></div>
+    <div id="jobs"><div class="row"><div><div class="when">Sep 2024 – Present</div><div class="where">Centricity Wealth Tech Pvt Ltd, Gurugram · Fintech / Wealth Management</div></div><div><h3>Software Developer</h3><ul><li>Develop and maintain a fintech advisory web app and operational dashboards with Angular, TypeScript, SCSS and Bootstrap; also worked on Next.js pages and features.</li><li>Owned the complete UI layer of the Angular 19 migration, upgrading to Bootstrap 5 and fixing all UI breakage while keeping every screen responsive and cross-browser compatible.</li><li>Rebuilt the Partner Empanelment (advisor onboarding) journey: fully responsive, Core Web Vitals-compliant and simpler, so partners finish onboarding faster.</li><li>Reduced bundle size and codebase by ~15–20% through dead-code removal, refactoring, lazy loading and optimised rendering.</li><li>Build React Native features for the iOS and Android app and added Mixpanel event tracking for key user actions.</li><li>Integrate REST APIs with backend developers, support Node.js bug fixes, and run cross-browser testing on BrowserStack with manual QA test cases.</li></ul><div class="tags"><span>Angular 19</span><span>TypeScript</span><span>Next.js</span><span>React Native</span><span>Bootstrap 5</span><span>Mixpanel</span><span>BrowserStack</span></div></div></div><div class="row"><div><div class="when">Apr 2022 – Sep 2024</div><div class="where">SingleInterface, Gurugram · Hyperlocal marketing for multi-location brands</div></div><div><h3>UI Developer</h3><ul><li>Built dynamic, mobile-first web apps with React.js (Hooks), Redux, TypeScript, JavaScript (ES6+) and SCSS.</li><li>Designed reusable Material UI component libraries for a consistent UI across product modules.</li><li>Developed SEO-friendly, high-traffic store pages for national brands like Patanjali, Tata 1mg, Domino's and Wow! Momo.</li><li>Improved Lighthouse scores and mobile load times with lazy loading, code splitting and asset minification.</li><li>Built a drag-and-drop Theme Builder in React and Redux with a PHP backend, cutting client onboarding time.</li></ul><div class="tags"><span>React.js</span><span>Redux</span><span>TypeScript</span><span>Material UI</span><span>SCSS</span><span>PHP</span><span>SEO</span></div></div></div></div>
   </div>
 </section>
 
 <section id="skills" style="padding-top:0">
   <div class="wrap reveal">
     <div class="sh"><small>Skills</small><h2>What I work with.</h2></div>
-    <div class="groups" id="groups"></div>
+    <div class="groups" id="groups"><div class="grp"><h3>Frontend</h3><ul><li>Angular (v19)<em>Primary</em></li><li>React.js (Hooks)<em>Core</em></li><li>Next.js<em>SSR / pages</em></li><li>Redux & Context API<em>State</em></li><li>TypeScript<em>Daily</em></li><li>JavaScript (ES6+)<em>Daily</em></li><li>HTML5, CSS3 & SCSS<em>Expert</em></li></ul></div><div class="grp"><h3>UI & Mobile</h3><ul><li>React Native<em>iOS & Android</em></li><li>Bootstrap 5 & Material UI<em>UI kits</em></li><li>Tailwind CSS<em>Styling</em></li><li>Responsive web design<em>Expert</em></li><li>Figma to code<em>Pixel-perfect</em></li><li>Reusable component libraries<em>Architecture</em></li></ul></div><div class="grp"><h3>Quality, APIs & Tools</h3><ul><li>REST APIs & JSON<em>Integration</em></li><li>Performance & technical SEO<em>Core Web Vitals</em></li><li>Unit & cross-browser testing<em>BrowserStack</em></li><li>Node.js & PHP<em>Backend fixes</em></li><li>Mixpanel<em>Analytics</em></li><li>Git, JIRA & CI/CD<em>Workflow</em></li><li>Claude, ChatGPT & Cursor<em>AI-assisted dev</em></li></ul></div></div>
   </div>
 </section>
 
 <section id="work" style="padding-top:0">
   <div class="wrap reveal">
     <div class="sh"><small>Selected work</small><h2>Things I've built.</h2></div>
-    <div class="work" id="cards"></div>
+    <div class="work" id="cards"><article class="card"><span class="k">Angular 19 · TypeScript · Bootstrap 5 · SCSS</span><h3>OneDigital Advisory Web App</h3><p>Built a new advisory dashboard from scratch, with a main dashboard, Team/Partners, Onboarding Summary and widgets made from reusable Angular components. Every screen is responsive from mobile to large monitors.</p><span class="at">Built at Centricity</span></article><article class="card"><span class="k">Angular · TypeScript · SCSS · REST APIs</span><h3>Partner Empanelment Redesign</h3><p>Rebuilt the multi-step advisor onboarding flow as a clear, guided roadmap with a new UI theme. It's fully responsive and passes Core Web Vitals, so partners finish faster with fewer drop-offs.</p><span class="at">Built at Centricity</span></article><article class="card"><span class="k">React Native · TypeScript · REST APIs</span><h3>Fixed Deposit Module, Mobile App</h3><p>FD Calculator, FD Comparison (up to 4 FDs side by side), Brochures Library and My FDs for iOS and Android, with form validation, friendly error handling and end-to-end QA test cases.</p><span class="at">Built at Centricity</span></article><article class="card"><span class="k">React.js · Redux · JavaScript · PHP</span><h3>Drag-and-Drop Theme Builder</h3><p>A no-code website and theme builder, with Redux managing layout, components and theme state, so teams can create brand websites quickly and onboard clients sooner.</p><span class="at">Built at SingleInterface</span></article></div>
   </div>
 </section>
 
@@ -359,16 +381,26 @@ const groups=[
   {t:"UI & Mobile",s:[["React Native","iOS & Android"],["Bootstrap 5 & Material UI","UI kits"],["Tailwind CSS","Styling"],["Responsive web design","Expert"],["Figma to code","Pixel-perfect"],["Reusable component libraries","Architecture"]]},
   {t:"Quality, APIs & Tools",s:[["REST APIs & JSON","Integration"],["Performance & technical SEO","Core Web Vitals"],["Unit & cross-browser testing","BrowserStack"],["Node.js & PHP","Backend fixes"],["Mixpanel","Analytics"],["Git, JIRA & CI/CD","Workflow"],["Claude, ChatGPT & Cursor","AI-assisted dev"]]}
 ];
+/* ===== ADD A NEW PROJECT: copy this block to the TOP of the list below and fill it in =====
+  {k:"React.js · Tailwind · API",            // tech stack
+   t:"My Project Name",                       // title
+   d:"One or two lines on what it does.",     // description
+   at:"Personal project",                     // label at the bottom
+   live:"https://my-project.vercel.app",      // optional: live link (delete line if none)
+   code:"https://github.com/username/repo"},  // optional: GitHub link (delete line if none)
+=========================================================================================== */
 const work=[
-  {k:"Angular 19 · TypeScript · Bootstrap 5 · SCSS",t:"OneDigital Advisory Web App",d:"Built a new advisory dashboard from scratch, with a main dashboard, Team/Partners, Onboarding Summary and widgets made from reusable Angular components. Every screen is responsive from mobile to large monitors.",at:"Centricity"},
-  {k:"Angular · TypeScript · SCSS · REST APIs",t:"Partner Empanelment Redesign",d:"Rebuilt the multi-step advisor onboarding flow as a clear, guided roadmap with a new UI theme. It's fully responsive and passes Core Web Vitals, so partners finish faster with fewer drop-offs.",at:"Centricity"},
-  {k:"React Native · TypeScript · REST APIs",t:"Fixed Deposit Module, Mobile App",d:"FD Calculator, FD Comparison (up to 4 FDs side by side), Brochures Library and My FDs for iOS and Android, with form validation, friendly error handling and end-to-end QA test cases.",at:"Centricity"},
-  {k:"React.js · Redux · JavaScript · PHP",t:"Drag-and-Drop Theme Builder",d:"A no-code website and theme builder, with Redux managing layout, components and theme state, so teams can create brand websites quickly and onboard clients sooner.",at:"SingleInterface"}
+  {k:"Angular 19 · TypeScript · Bootstrap 5 · SCSS",t:"OneDigital Advisory Web App",d:"Built a new advisory dashboard from scratch, with a main dashboard, Team/Partners, Onboarding Summary and widgets made from reusable Angular components. Every screen is responsive from mobile to large monitors.",at:"Built at Centricity"},
+  {k:"Angular · TypeScript · SCSS · REST APIs",t:"Partner Empanelment Redesign",d:"Rebuilt the multi-step advisor onboarding flow as a clear, guided roadmap with a new UI theme. It's fully responsive and passes Core Web Vitals, so partners finish faster with fewer drop-offs.",at:"Built at Centricity"},
+  {k:"React Native · TypeScript · REST APIs",t:"Fixed Deposit Module, Mobile App",d:"FD Calculator, FD Comparison (up to 4 FDs side by side), Brochures Library and My FDs for iOS and Android, with form validation, friendly error handling and end-to-end QA test cases.",at:"Built at Centricity"},
+  {k:"React.js · Redux · JavaScript · PHP",t:"Drag-and-Drop Theme Builder",d:"A no-code website and theme builder, with Redux managing layout, components and theme state, so teams can create brand websites quickly and onboard clients sooner.",at:"Built at SingleInterface"}
 ];
 const $=id=>document.getElementById(id);
 $("jobs").innerHTML=jobs.map(j=>`<div class="row"><div><div class="when">${j.when}</div><div class="where">${j.co}</div></div><div><h3>${j.role}</h3><ul>${j.pts.map(p=>`<li>${p}</li>`).join("")}</ul><div class="tags">${j.tags.map(t=>`<span>${t}</span>`).join("")}</div></div></div>`).join("");
 $("groups").innerHTML=groups.map(g=>`<div class="grp"><h3>${g.t}</h3><ul>${g.s.map(s=>`<li>${s[0]}<em>${s[1]}</em></li>`).join("")}</ul></div>`).join("");
-$("cards").innerHTML=work.map(w=>`<article class="card"><span class="k">${w.k}</span><h3>${w.t}</h3><p>${w.d}</p><span class="at">Built at ${w.at}</span></article>`).join("");
+$("cards").innerHTML=work.map(w=>{
+  const links=[w.live&&`<a href="${w.live}" target="_blank" rel="noopener">Live demo ↗</a>`,w.code&&`<a href="${w.code}" target="_blank" rel="noopener">GitHub ↗</a>`].filter(Boolean).join("");
+  return `<article class="card"><span class="k">${w.k}</span><h3>${w.t}</h3><p>${w.d}</p><span class="at">${w.at}</span>${links?`<div class="plinks">${links}</div>`:""}</article>`}).join("");
 $("yr").textContent="© "+new Date().getFullYear()+" Harsh Bhardwaj";
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.1});
 document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
